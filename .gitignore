@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# FAISS / cache / outputs
+faiss_rag/
+*.csv
+*.txt
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
